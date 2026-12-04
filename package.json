@@ -1,0 +1,11 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Genera un verso y un audio a partir de un mundo imaginario.",
+  "keywords": ["nodejs", "poesia", "ia", "sena"],
+  "author": "Santy HNZG",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": { "object-hash": "^3.0.0" }
+}
