@@ -82,8 +82,16 @@ Configuré `.env` para mantener las claves fuera del código fuente. El programa
 
 ## G. Error y solución
 
-Completar esta sección con un error real ocurrido durante la ejecución, copiando el mensaje exacto de la consola y explicando el cambio que lo resolvió. No debo inventar el error ni incluir claves API.
+Durante la primera ejecución de `npm publish --dry-run` apareció este error:
 
-**Mensaje del error:** `[Pegar aquí el mensaje real de la consola.]`
+```text
+EPERM: operation not permitted, open 'C:\\Users\\santy\\AppData\\Local\\npm-cache\\_cacache\\tmp\\...'
+```
 
-**Solución:** `[Explicar aquí el cambio realizado.]`
+La solución fue repetir el comando con permisos autorizados. El comando es un
+simulacro y no publica el paquete; después funcionó correctamente y mostró que
+solo se incluirían los archivos necesarios del proyecto.
+
+**Mensaje del error:** `EPERM: operation not permitted` al escribir en el caché temporal de npm.
+
+**Solución:** Ejecuté nuevamente `npm publish --dry-run` con permisos autorizados.

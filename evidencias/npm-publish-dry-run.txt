@@ -1,0 +1,10 @@
+Evidencia: npm publish --dry-run
+
+Resultado: correcto. El comando no publicó el paquete porque se ejecutó en modo
+dry-run.
+
+Archivos incluidos: .env.example, AGENTS.md, PROMPT.md, README.md,
+evidencias/, package.json y src/.
+
+No se incluyeron .env, node_modules/, data/, versos/ ni audios/ gracias a
+.gitignore.
