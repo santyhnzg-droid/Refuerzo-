@@ -1,0 +1,23 @@
+# Evidencia de validaciones locales
+
+## Sin argumentos
+
+Comando: `node src/index.js`
+
+Salida:
+
+```text
+Uso: npm start -- "situación" "mundo" "sentimiento 1" "sentimiento 2" "sentimiento 3".
+```
+
+## Sentimientos repetidos
+
+Comando: `node src/index.js "situacion" "mundo" "alegria" "alegria" "miedo"`
+
+Salida:
+
+```text
+Los tres sentimientos deben ser distintos, sin importar mayúsculas.
+```
+
+Estas salidas fueron obtenidas localmente sin llamar a las APIs.
